@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Respiration Zen 🌺</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  min-height:100vh;
+  background: linear-gradient(-45deg, #ff7f7f, #ff9a8b, #ffb199, #ff6f61);
+  background-size:400% 400%;
+  animation: gradientMove 12s ease infinite;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  color:white;
+}
+
+@keyframes gradientMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* HEADER */
+
+header{
+  text-align:center;
+  padding:60px 20px 30px 20px;
+}
+
+header h1{
+  font-size:3.2em;
+  font-weight:700;
+  letter-spacing:2px;
+  text-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+header p{
+  margin-top:15px;
+  font-weight:300;
+  opacity:0.9;
+  font-size:1.1em;
+}
+
+/* CONTAINER */
+
+.container{
+  width:90%;
+  max-width:1100px;
+  backdrop-filter:blur(18px);
+  background:rgba(255,255,255,0.15);
+  border-radius:25px;
+  padding:40px;
+  box-shadow:0 25px 60px rgba(0,0,0,0.3);
+}
+
+/* SECTION TITLE */
+
+.section-title{
+  font-size:1.7em;
+  margin:40px 0 20px 0;
+  text-align:left;
+  font-weight:500;
+}
+
+/* GRID */
+
+.links{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+/* BUTTON CARD */
+
+.link-button{
+  padding:25px;
+  border-radius:18px;
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+  background:linear-gradient(135deg,#ff6f61,#ff9472);
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  transition:0.3s;
+}
+
+.link-button:hover{
+  transform:translateY(-6px) scale(1.03);
+  background:linear-gradient(135deg,#ff9472,#ff6f61);
+  box-shadow:0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* FOOTER */
+
+footer{
+  margin-top:50px;
+  padding:25px;
+  text-align:center;
+  font-size:0.9em;
+  opacity:0.9;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Respiration Zen 🌺</h1>
+  <p>Respirer • Se détendre • Se recentrer • Gérer le stress 🌊</p>
+</header>
+
+<div class="container">
+
+  <div class="section-title">🌿 Exercices de respiration</div>
+  <div class="links">
+    <a class="link-button" href="https://www.youtube.com/watch?v=7Ep5mKuRmAA" target="_blank">
+      Respiration abdominale profonde
+    </a>
+
+    <a class="link-button" href="https://www.youtube.com/watch?v=jHqJ_RE4cWE" target="_blank">
+      Technique 4-7-8 anti-stress
+    </a>
+
+    <a class="link-button" href="https://www.youtube.com/watch?v=uA47yTWbyvM" target="_blank">
+      Calmer l’anxiété par la respiration
+    </a>
+  </div>
+
+  <div class="section-title">🎧 ASMR & Relaxation</div>
+  <div class="links">
+    <a class="link-button" href="https://www.youtube.com/watch?v=-WCMEVGvozc" target="_blank">
+      ASMR FR – Respiration guidée
+    </a>
+
+    <a class="link-button" href="https://www.youtube.com/watch?v=aysGuAXjIzY" target="_blank">
+      ASMR Relax & Guided Breathing
+    </a>
+
+    <a class="link-button" href="https://www.youtube.com/watch?v=BH4LWSgkIZk" target="_blank">
+      ASMR Détente profonde
+    </a>
+
+    <a class="link-button" href="https://www.youtube.com/watch?v=tO_JaoElwgE" target="_blank">
+      ASMR Exercice respiration 🌬️
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  ✨ Créé par la classe CG 27 ✨
+</footer>
+
+</body>
+</html>
